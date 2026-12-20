@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Mada Player",
+  "description": "Lightweight, fast Android video player powered by Media3 (ExoPlayer) with folder browsing, Arabic/English RTL subtitles, gesture controls, HW/SW decoder switching, and Picture-in-Picture mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
